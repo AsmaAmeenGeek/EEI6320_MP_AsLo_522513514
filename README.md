@@ -1,5 +1,3 @@
-```
-
 ## Installation and Execution
 
 ### 1. Clone the repository
