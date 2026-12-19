@@ -1,0 +1,166 @@
+[
+  {
+    "question_id": "Q001",
+    "skill": "grammar",
+    "topic": "Basic sentence structure",
+    "difficulty": "beginner",
+    "question": "Choose the correct sentence.",
+    "options": [
+      "She go to school.",
+      "She goes to school.",
+      "She going to school.",
+      "She gone to school."
+    ],
+    "correct_answer": "She goes to school."
+  },
+  {
+    "question_id": "Q002",
+    "skill": "grammar",
+    "topic": "Articles",
+    "difficulty": "beginner",
+    "question": "I saw _______ elephant at the zoo.",
+    "options": ["a", "an", "the", "no article"],
+    "correct_answer": "an"
+  },
+  {
+    "question_id": "Q003",
+    "skill": "grammar",
+    "topic": "Present simple tense",
+    "difficulty": "elementary",
+    "question": "My brother ________ football every evening.",
+    "options": ["play", "plays", "playing", "played"],
+    "correct_answer": "plays"
+  },
+  {
+    "question_id": "Q004",
+    "skill": "grammar",
+    "topic": "Past simple tense",
+    "difficulty": "elementary",
+    "question": "Yesterday, we _______ to the library.",
+    "options": ["go", "goes", "went", "going"],
+    "correct_answer": "went"
+  },
+  {
+    "question_id": "Q005",
+    "skill": "grammar",
+    "topic": "Prepositions",
+    "difficulty": "beginner",
+    "question": "The book is _______ the table.",
+    "options": ["on", "at", "by", "from"],
+    "correct_answer": "on"
+  },
+  {
+    "question_id": "Q006",
+    "skill": "grammar",
+    "topic": "Subject-verb agreement",
+    "difficulty": "elementary",
+    "question": "The students _______ in the classroom.",
+    "options": ["is", "am", "are", "was"],
+    "correct_answer": "are"
+  },
+  {
+    "question_id": "Q007",
+    "skill": "vocabulary",
+    "topic": "Everyday vocabulary",
+    "difficulty": "beginner",
+    "question": "What is the opposite of 'happy'?",
+    "options": ["Glad", "Sad", "Excited", "Kind"],
+    "correct_answer": "Sad"
+  },
+  {
+    "question_id": "Q008",
+    "skill": "vocabulary",
+    "topic": "Everyday vocabulary",
+    "difficulty": "beginner",
+    "question": "Which word means 'very big'?",
+    "options": ["Tiny", "Huge", "Short", "Weak"],
+    "correct_answer": "Huge"
+  },
+  {
+    "question_id": "Q009",
+    "skill": "vocabulary",
+    "topic": "School vocabulary",
+    "difficulty": "beginner",
+    "question": "Where do students borrow books?",
+    "options": ["Laboratory", "Library", "Playground", "Canteen"],
+    "correct_answer": "Library"
+  },
+  {
+    "question_id": "Q010",
+    "skill": "vocabulary",
+    "topic": "Synonyms",
+    "difficulty": "elementary",
+    "question": "Which word has a similar meaning to 'begin'?",
+    "options": ["Finish", "Start", "Stop", "Close"],
+    "correct_answer": "Start"
+  },
+  {
+    "question_id": "Q011",
+    "skill": "reading",
+    "topic": "Identifying main ideas",
+    "difficulty": "beginner",
+    "question": "Read: 'Nimal wakes up early every day. He brushes his teeth, eats breakfast and walks to school.' What is the passage mainly about?",
+    "options": [
+      "Nimal's daily routine",
+      "Nimal's favourite food",
+      "Nimal's holiday",
+      "Nimal's family"
+    ],
+    "correct_answer": "Nimal's daily routine"
+  },
+  {
+    "question_id": "Q012",
+    "skill": "reading",
+    "topic": "Finding specific information",
+    "difficulty": "elementary",
+    "question": "Read: 'Sara has a red bag and three books. She takes the books to school.' How many books does Sara have?",
+    "options": ["One", "Two", "Three", "Four"],
+    "correct_answer": "Three"
+  },
+  {
+    "question_id": "Q013",
+    "skill": "reading",
+    "topic": "Vocabulary in context",
+    "difficulty": "elementary",
+    "question": "Read: 'The little boy was exhausted after running for an hour.' What does 'exhausted' mean?",
+    "options": ["Very tired", "Very happy", "Very hungry", "Very angry"],
+    "correct_answer": "Very tired"
+  },
+  {
+    "question_id": "Q014",
+    "skill": "writing",
+    "topic": "Sentence ordering",
+    "difficulty": "beginner",
+    "question": "Choose the correctly ordered sentence.",
+    "options": [
+      "School I go to every day.",
+      "I go to school every day.",
+      "Every school go I day to.",
+      "Go I every day school to."
+    ],
+    "correct_answer": "I go to school every day."
+  },
+  {
+    "question_id": "Q015",
+    "skill": "writing",
+    "topic": "Capitalisation and punctuation",
+    "difficulty": "beginner",
+    "question": "Choose the correctly written sentence.",
+    "options": [
+      "my name is sara",
+      "My name is Sara.",
+      "my Name is Sara",
+      "My name is sara"
+    ],
+    "correct_answer": "My name is Sara."
+  },
+  {
+    "question_id": "Q016",
+    "skill": "writing",
+    "topic": "Punctuation",
+    "difficulty": "elementary",
+    "question": "Which punctuation mark should end this question: 'Where do you live___'?",
+    "options": [".", ",", "?", "!"],
+    "correct_answer": "?"
+  }
+]

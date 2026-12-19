@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local database files
+*.db
+*.sqlite3
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+.agents/skills/
+
+# Test folder
+tests/
+
+# Development assistance files
+.agents/
+
+# Unused development tooling
+.github/

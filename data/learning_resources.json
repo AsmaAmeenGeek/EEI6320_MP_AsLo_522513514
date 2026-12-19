@@ -1,0 +1,182 @@
+[
+  {
+    "resource_id": "G001",
+    "topic": "Basic sentence structure",
+    "skill": "grammar",
+    "difficulty": "beginner",
+    "resource_type": "notes",
+    "prerequisites": [],
+    "description": "Learn how to form simple English sentences using subject, verb and object."
+  },
+  {
+    "resource_id": "G002",
+    "topic": "Articles (a, an, the)",
+    "skill": "grammar",
+    "difficulty": "beginner",
+    "resource_type": "examples",
+    "prerequisites": ["G001"],
+    "description": "Understand and practise the correct use of a, an and the."
+  },
+  {
+    "resource_id": "G003",
+    "topic": "Present simple tense",
+    "skill": "grammar",
+    "difficulty": "elementary",
+    "resource_type": "video",
+    "prerequisites": ["G001"],
+    "description": "Learn how to describe daily routines and habits using the present simple tense."
+  },
+  {
+    "resource_id": "G004",
+    "topic": "Past simple tense",
+    "skill": "grammar",
+    "difficulty": "elementary",
+    "resource_type": "exercises",
+    "prerequisites": ["G003"],
+    "description": "Practise using regular and common irregular verbs to describe past events."
+  },
+  {
+    "resource_id": "G005",
+    "topic": "Personal pronouns",
+    "skill": "grammar",
+    "difficulty": "beginner",
+    "resource_type": "exercises",
+    "prerequisites": ["G001"],
+    "description": "Practise using personal pronouns such as I, you, he, she, it, we and they."
+  },
+  {
+    "resource_id": "G006",
+    "topic": "Prepositions of place",
+    "skill": "grammar",
+    "difficulty": "elementary",
+    "resource_type": "examples",
+    "prerequisites": ["G002"],
+    "description": "Learn how to use in, on, under, behind and between to describe locations."
+  },
+  {
+    "resource_id": "V001",
+    "topic": "Everyday vocabulary",
+    "skill": "vocabulary",
+    "difficulty": "beginner",
+    "resource_type": "flashcards",
+    "prerequisites": [],
+    "description": "Learn common English words used in everyday situations."
+  },
+  {
+    "resource_id": "V002",
+    "topic": "School vocabulary",
+    "skill": "vocabulary",
+    "difficulty": "beginner",
+    "resource_type": "examples",
+    "prerequisites": ["V001"],
+    "description": "Learn English words related to school, classrooms and education."
+  },
+  {
+    "resource_id": "V003",
+    "topic": "Synonyms and antonyms",
+    "skill": "vocabulary",
+    "difficulty": "elementary",
+    "resource_type": "exercises",
+    "prerequisites": ["V001"],
+    "description": "Identify words with similar and opposite meanings."
+  },
+  {
+    "resource_id": "V004",
+    "topic": "Vocabulary in context",
+    "skill": "vocabulary",
+    "difficulty": "lower-intermediate",
+    "resource_type": "reading",
+    "prerequisites": ["V003"],
+    "description": "Understand unfamiliar words by using clues from surrounding sentences."
+  },
+  {
+    "resource_id": "V005",
+    "topic": "Action verbs",
+    "skill": "vocabulary",
+    "difficulty": "beginner",
+    "resource_type": "flashcards",
+    "prerequisites": ["V001"],
+    "description": "Learn common action words such as run, jump, write, read and speak."
+  },
+  {
+    "resource_id": "V006",
+    "topic": "Word meanings in context",
+    "skill": "vocabulary",
+    "difficulty": "elementary",
+    "resource_type": "exercises",
+    "prerequisites": ["V002"],
+    "description": "Practise selecting appropriate word meanings in simple English sentences."
+  },
+  {
+    "resource_id": "R001",
+    "topic": "Identifying main ideas",
+    "skill": "reading",
+    "difficulty": "beginner",
+    "resource_type": "reading",
+    "prerequisites": ["V001"],
+    "description": "Read short passages and identify their main ideas."
+  },
+  {
+    "resource_id": "R002",
+    "topic": "Finding specific information",
+    "skill": "reading",
+    "difficulty": "elementary",
+    "resource_type": "exercises",
+    "prerequisites": ["R001"],
+    "description": "Practise locating names, places, dates and other details in short texts."
+  },
+  {
+    "resource_id": "R003",
+    "topic": "Understanding short stories",
+    "skill": "reading",
+    "difficulty": "beginner",
+    "resource_type": "reading",
+    "prerequisites": ["R001"],
+    "description": "Read simple stories and understand their characters, events and settings."
+  },
+  {
+    "resource_id": "R004",
+    "topic": "Reading comprehension practice",
+    "skill": "reading",
+    "difficulty": "elementary",
+    "resource_type": "video",
+    "prerequisites": ["R002"],
+    "description": "Learn strategies for understanding short passages and answering comprehension questions."
+  },
+  {
+    "resource_id": "W001",
+    "topic": "Sentence ordering",
+    "skill": "writing",
+    "difficulty": "beginner",
+    "resource_type": "exercises",
+    "prerequisites": ["G001"],
+    "description": "Arrange words in the correct order to create meaningful English sentences."
+  },
+  {
+    "resource_id": "W002",
+    "topic": "Capitalisation and punctuation",
+    "skill": "writing",
+    "difficulty": "elementary",
+    "resource_type": "notes",
+    "prerequisites": ["W001"],
+    "description": "Learn to use capital letters, full stops, commas and question marks correctly."
+  },
+  {
+    "resource_id": "W003",
+    "topic": "Building simple paragraphs",
+    "skill": "writing",
+    "difficulty": "elementary",
+    "resource_type": "examples",
+    "prerequisites": ["W001"],
+    "description": "Learn how to organise related sentences into a clear and meaningful paragraph."
+  },
+  {
+    "resource_id": "W004",
+    "topic": "Writing about daily routines",
+    "skill": "writing",
+    "difficulty": "beginner",
+    "resource_type": "exercises",
+    "prerequisites": ["G003"],
+    "description": "Practise writing short sentences about everyday activities and personal routines."
+  }
+]

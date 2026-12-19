@@ -1,0 +1,1301 @@
+[
+  {
+    "resource_id": "G001",
+    "lesson_title": "Building Basic English Sentences",
+    "introduction": "A sentence is a group of words that expresses a complete idea. Most simple English sentences follow the Subject + Verb + Object pattern.",
+    "sections": [
+      {
+        "heading": "1. Subject",
+        "content": "The subject tells us who or what the sentence is about. Example: The girl, My brother, The teacher."
+      },
+      {
+        "heading": "2. Verb",
+        "content": "The verb tells us what the subject does. Example: reads, plays, eats, writes."
+      },
+      {
+        "heading": "3. Object",
+        "content": "The object receives the action of the verb. Example: a book, football, an apple."
+      },
+      {
+        "heading": "Putting them together",
+        "content": "The girl + reads + a book = The girl reads a book."
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The boy kicks the ball.",
+        "subject": "The boy",
+        "verb": "kicks",
+        "object": "the ball"
+      },
+      {
+        "sentence": "Sara writes a letter.",
+        "subject": "Sara",
+        "verb": "writes",
+        "object": "a letter"
+      },
+      {
+        "sentence": "My mother cooks dinner.",
+        "subject": "My mother",
+        "verb": "cooks",
+        "object": "dinner"
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "She school goes to.",
+          "She goes to school.",
+          "Goes she school to."
+        ],
+        "correct_answer": "She goes to school.",
+        "explanation": "The correct order is Subject (She) + Verb (goes) + Place (to school)."
+      },
+      {
+        "question": "Identify the verb in: The cat drinks milk.",
+        "options": ["cat", "drinks", "milk"],
+        "correct_answer": "drinks",
+        "explanation": "Drinks is the action performed by the cat."
+      },
+      {
+        "question": "Identify the subject in: Nimal plays cricket.",
+        "options": ["Nimal", "plays", "cricket"],
+        "correct_answer": "Nimal",
+        "explanation": "Nimal is the person performing the action."
+      }
+    ]
+  },
+  {
+    "resource_id": "V001",
+    "lesson_title": "Everyday English Vocabulary",
+    "introduction": "Vocabulary means the words we know and use. Learning everyday English words helps us communicate at school, at home and with friends.",
+    "sections": [
+      {
+        "heading": "1. People",
+        "content": "Teacher – a person who teaches. Student – a person who learns. Friend – someone you know and like."
+      },
+      {
+        "heading": "2. Places",
+        "content": "School – a place where students learn. Library – a place where people read or borrow books. Hospital – a place where sick people receive care."
+      },
+      {
+        "heading": "3. Everyday actions",
+        "content": "Eat – to take food. Read – to look at and understand written words. Write – to form words using letters."
+      },
+      {
+        "heading": "4. Describing words",
+        "content": "Happy – feeling good. Huge – very big. Tiny – very small."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Happy",
+        "meaning": "Feeling pleased or joyful.",
+        "sentence": "I feel happy when I play with my friends."
+      },
+      {
+        "word": "Library",
+        "meaning": "A place where people read or borrow books.",
+        "sentence": "I borrow storybooks from the library."
+      },
+      {
+        "word": "Huge",
+        "meaning": "Very big.",
+        "sentence": "An elephant is a huge animal."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "What is the opposite of happy?",
+        "options": ["Sad", "Glad", "Excited"],
+        "correct_answer": "Sad",
+        "explanation": "Sad is the opposite of happy."
+      },
+      {
+        "question": "Which word means very big?",
+        "options": ["Tiny", "Huge", "Weak"],
+        "correct_answer": "Huge",
+        "explanation": "Huge means very big."
+      },
+      {
+        "question": "Where can students borrow books?",
+        "options": ["Library", "Playground", "Canteen"],
+        "correct_answer": "Library",
+        "explanation": "A library is a place where people can borrow books."
+      }
+    ]
+  },
+  {
+    "resource_id": "W001",
+    "lesson_title": "Building Correct English Sentences",
+    "introduction": "Sentence ordering means arranging words in the correct order to make a meaningful sentence. In English, a simple sentence usually follows Subject + Verb + Object.",
+    "sections": [
+      {
+        "heading": "1. Start with the Subject",
+        "content": "The subject tells us who or what the sentence is about. Example: The girl, My brother, The teacher."
+      },
+      {
+        "heading": "2. Add the Verb",
+        "content": "The verb tells us what the subject does. Example: plays, reads, writes, eats."
+      },
+      {
+        "heading": "3. Add the Object",
+        "content": "The object receives the action. Example: a book, football, an apple."
+      },
+      {
+        "heading": "4. Arrange the Words",
+        "content": "Put the subject first, followed by the verb and then the object. Example: The boy + kicks + the ball = The boy kicks the ball."
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "The girl reads a book.",
+        "subject": "The girl",
+        "verb": "reads",
+        "object": "a book"
+      },
+      {
+        "sentence": "Nimal plays cricket.",
+        "subject": "Nimal",
+        "verb": "plays",
+        "object": "cricket"
+      },
+      {
+        "sentence": "My mother cooks dinner.",
+        "subject": "My mother",
+        "verb": "cooks",
+        "object": "dinner"
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the correctly ordered sentence.",
+        "options": [
+          "School I go to every day.",
+          "I go to school every day.",
+          "Every school go I day to."
+        ],
+        "correct_answer": "I go to school every day.",
+        "explanation": "The correct order is Subject (I) + Verb (go) + Place (to school) + Time (every day)."
+      },
+      {
+        "question": "Which word should come first in this sentence: '_____ eats an apple.'?",
+        "options": ["eats", "apple", "She"],
+        "correct_answer": "She",
+        "explanation": "The subject 'She' comes before the verb 'eats'."
+      },
+      {
+        "question": "Arrange these words to make a correct sentence: 'football / plays / Ravi'.",
+        "options": [
+          "Football Ravi plays.",
+          "Ravi plays football.",
+          "Plays football Ravi."
+        ],
+        "correct_answer": "Ravi plays football.",
+        "explanation": "Ravi is the subject, plays is the verb, and football is the object."
+      }
+    ]
+  },
+  {
+    "resource_id": "G002",
+    "lesson_title": "Using Articles: A, An and The",
+    "introduction": "Articles are small words used before nouns. The three English articles are a, an and the. Learning when to use them helps us write correct sentences.",
+    "sections": [
+      {
+        "heading": "1. Using A",
+        "content": "Use 'a' before a singular countable noun that begins with a consonant sound. Examples: a book, a cat, a teacher."
+      },
+      {
+        "heading": "2. Using An",
+        "content": "Use 'an' before a singular countable noun that begins with a vowel sound. Examples: an apple, an egg, an umbrella."
+      },
+      {
+        "heading": "3. Using The",
+        "content": "Use 'the' when talking about a particular person, place or thing that is known to the speaker and listener. Example: The sun is bright."
+      },
+      {
+        "heading": "4. Remember the Difference",
+        "content": "Use a or an when referring to something in a general way for the first time. Use the when referring to something specific or already mentioned."
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "I saw a bird in the garden.",
+        "subject": "I",
+        "verb": "saw",
+        "object": "a bird"
+      },
+      {
+        "sentence": "She ate an orange.",
+        "subject": "She",
+        "verb": "ate",
+        "object": "an orange"
+      },
+      {
+        "sentence": "The moon shines at night.",
+        "subject": "The moon",
+        "verb": "shines",
+        "object": "at night"
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the correct article: I have _____ umbrella.",
+        "options": ["a", "an", "the"],
+        "correct_answer": "an",
+        "explanation": "Umbrella begins with a vowel sound, so we use 'an'."
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "She has a apple.",
+          "She has an apple.",
+          "She has the apple every."
+        ],
+        "correct_answer": "She has an apple.",
+        "explanation": "We use 'an' before the vowel sound in apple."
+      },
+      {
+        "question": "Which article is commonly used for something specific?",
+        "options": ["A", "An", "The"],
+        "correct_answer": "The",
+        "explanation": "'The' refers to a particular or specific person, place or thing."
+      }
+    ]
+  },
+  {
+    "resource_id": "G003",
+    "lesson_title": "Understanding the Present Simple Tense",
+    "introduction": "The present simple tense is used to talk about daily routines, habits, facts and things that are generally true.",
+    "sections": [
+      {
+        "heading": "1. Daily Routines",
+        "content": "We use the present simple to describe regular activities. Examples: I wake up early. We go to school every day."
+      },
+      {
+        "heading": "2. Using He, She and It",
+        "content": "For he, she and it, we usually add -s or -es to the verb. Examples: He plays cricket. She watches television."
+      },
+      {
+        "heading": "3. Using I, You, We and They",
+        "content": "Use the base form of the verb with I, you, we and they. Examples: I read books. They play football."
+      },
+      {
+        "heading": "4. Negative Sentences",
+        "content": "Use do not (don't) with I, you, we and they. Use does not (doesn't) with he, she and it. Examples: I don't like tea. She doesn't play tennis."
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "She goes to school every day.",
+        "subject": "She",
+        "verb": "goes",
+        "object": "to school every day"
+      },
+      {
+        "sentence": "They play football after school.",
+        "subject": "They",
+        "verb": "play",
+        "object": "football"
+      },
+      {
+        "sentence": "My father reads the newspaper.",
+        "subject": "My father",
+        "verb": "reads",
+        "object": "the newspaper"
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "He play cricket.",
+          "He plays cricket.",
+          "He playing cricket."
+        ],
+        "correct_answer": "He plays cricket.",
+        "explanation": "With he, she and it, we usually add -s or -es to the verb in the present simple."
+      },
+      {
+        "question": "Complete the sentence: They _____ to school every morning.",
+        "options": ["go", "goes", "going"],
+        "correct_answer": "go",
+        "explanation": "We use the base form 'go' with the subject 'they'."
+      },
+      {
+        "question": "Which sentence describes a daily routine?",
+        "options": [
+          "I visited my aunt yesterday.",
+          "I wake up at six every day.",
+          "I am sleeping now."
+        ],
+        "correct_answer": "I wake up at six every day.",
+        "explanation": "The present simple describes regular activities and daily routines."
+      }
+    ]
+  },
+  {
+    "resource_id": "G004",
+    "lesson_title": "Understanding the Past Simple Tense",
+    "introduction": "The past simple tense is used to describe actions or events that happened and finished in the past. Time expressions such as yesterday, last week and two days ago often indicate the past.",
+    "sections": [
+      {
+        "heading": "1. Regular Verbs",
+        "content": "Many verbs form their past tense by adding -ed. Examples: play – played, walk – walked, clean – cleaned."
+      },
+      {
+        "heading": "2. Irregular Verbs",
+        "content": "Some verbs change their form in the past and do not follow the -ed rule. Examples: go – went, eat – ate, see – saw."
+      },
+      {
+        "heading": "3. Negative Sentences",
+        "content": "Use did not (didn't) followed by the base form of the verb. Example: She did not play football. Do not use the past form after did not."
+      },
+      {
+        "heading": "4. Asking Questions",
+        "content": "Use Did + subject + base verb to ask past simple questions. Example: Did you visit your grandmother?"
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "I visited my grandmother yesterday.",
+        "subject": "I",
+        "verb": "visited",
+        "object": "my grandmother yesterday"
+      },
+      {
+        "sentence": "She ate an apple.",
+        "subject": "She",
+        "verb": "ate",
+        "object": "an apple"
+      },
+      {
+        "sentence": "They played cricket last Sunday.",
+        "subject": "They",
+        "verb": "played",
+        "object": "cricket last Sunday"
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the past form of 'play'.",
+        "options": ["Plays", "Played", "Playing"],
+        "correct_answer": "Played",
+        "explanation": "The past form of the regular verb 'play' is 'played'."
+      },
+      {
+        "question": "Complete the sentence: We _____ to the park yesterday.",
+        "options": ["go", "goes", "went"],
+        "correct_answer": "went",
+        "explanation": "Went is the irregular past form of the verb 'go'."
+      },
+      {
+        "question": "Choose the correct negative sentence.",
+        "options": [
+          "She did not went home.",
+          "She did not go home.",
+          "She does not went home."
+        ],
+        "correct_answer": "She did not go home.",
+        "explanation": "After 'did not', always use the base form of the verb."
+      }
+    ]
+  },
+  {
+    "resource_id": "V002",
+    "lesson_title": "Vocabulary for School Life",
+    "introduction": "School vocabulary includes words we commonly use in classrooms and school activities. Knowing these words helps us communicate with teachers and classmates.",
+    "sections": [
+      {
+        "heading": "1. People at School",
+        "content": "Teacher – a person who teaches. Principal – the head of a school. Classmate – another student in your class."
+      },
+      {
+        "heading": "2. Classroom Objects",
+        "content": "Notebook – a book used for writing notes. Blackboard – a dark board used by teachers for writing. Ruler – an object used to measure length."
+      },
+      {
+        "heading": "3. School Subjects",
+        "content": "Science – the study of the natural world. Mathematics – the study of numbers and calculations. English – a language subject."
+      },
+      {
+        "heading": "4. School Activities",
+        "content": "Learn – to gain knowledge. Borrow – to take something and return it later. Explain – to make something clear or easy to understand."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Notebook",
+        "meaning": "A book used by students for writing notes.",
+        "sentence": "I write my English lessons in my notebook."
+      },
+      {
+        "word": "Principal",
+        "meaning": "The person who leads and manages a school.",
+        "sentence": "The principal welcomed the new students."
+      },
+      {
+        "word": "Borrow",
+        "meaning": "To take something for a short time and return it later.",
+        "sentence": "I borrow a storybook from the school library."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Who is the head of a school?",
+        "options": ["Classmate", "Principal", "Student"],
+        "correct_answer": "Principal",
+        "explanation": "The principal is responsible for leading and managing a school."
+      },
+      {
+        "question": "Which object is used to measure length?",
+        "options": ["Ruler", "Notebook", "Eraser"],
+        "correct_answer": "Ruler",
+        "explanation": "A ruler is used to measure length."
+      },
+      {
+        "question": "What does 'borrow' mean?",
+        "options": [
+          "To throw something away",
+          "To take something and return it later",
+          "To buy something permanently"
+        ],
+        "correct_answer": "To take something and return it later",
+        "explanation": "Borrow means taking something for a limited time and returning it."
+      }
+    ]
+  },
+  {
+    "resource_id": "V003",
+    "lesson_title": "Understanding Synonyms and Antonyms",
+    "introduction": "Synonyms are words that have similar meanings. Antonyms are words that have opposite meanings. Learning them helps us use a wider range of English words.",
+    "sections": [
+      {
+        "heading": "1. What Are Synonyms?",
+        "content": "Synonyms are words with similar meanings. Examples: happy – glad, big – large, begin – start."
+      },
+      {
+        "heading": "2. What Are Antonyms?",
+        "content": "Antonyms are words with opposite meanings. Examples: happy – sad, hot – cold, tall – short."
+      },
+      {
+        "heading": "3. Using Synonyms",
+        "content": "You can replace a word with its synonym while keeping a similar meaning. Example: The big elephant is strong. The large elephant is strong."
+      },
+      {
+        "heading": "4. Using Antonyms",
+        "content": "Antonyms help us describe opposite ideas. Example: The water is hot. The water is cold."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Happy",
+        "meaning": "Synonym: Glad. Antonym: Sad.",
+        "sentence": "I feel happy when I play with my friends."
+      },
+      {
+        "word": "Big",
+        "meaning": "Synonym: Large. Antonym: Small.",
+        "sentence": "The elephant is big."
+      },
+      {
+        "word": "Begin",
+        "meaning": "Synonym: Start. Antonym: Finish.",
+        "sentence": "We begin our English lesson in the morning."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Which word is a synonym of 'begin'?",
+        "options": ["Finish", "Start", "Stop"],
+        "correct_answer": "Start",
+        "explanation": "Start and begin have similar meanings."
+      },
+      {
+        "question": "Which word is the opposite of 'hot'?",
+        "options": ["Warm", "Cold", "Boiling"],
+        "correct_answer": "Cold",
+        "explanation": "Cold is the opposite of hot."
+      },
+      {
+        "question": "Which word is a synonym of 'happy'?",
+        "options": ["Sad", "Angry", "Glad"],
+        "correct_answer": "Glad",
+        "explanation": "Glad and happy have similar meanings."
+      }
+    ]
+  },
+  {
+    "resource_id": "V004",
+    "lesson_title": "Understanding Vocabulary in Context",
+    "introduction": "Sometimes we can understand an unfamiliar word by looking at the other words in a sentence or paragraph. These surrounding words are called context clues.",
+    "sections": [
+      {
+        "heading": "1. What Are Context Clues?",
+        "content": "Context clues are hints found in nearby words or sentences that help us understand the meaning of an unfamiliar word."
+      },
+      {
+        "heading": "2. Using Descriptions",
+        "content": "A sentence may explain an unfamiliar word through a description. Example: The tiny insect was so small that I could hardly see it. Tiny means very small."
+      },
+      {
+        "heading": "3. Using Examples",
+        "content": "Examples in a sentence can help explain a word. Example: Citrus fruits, such as oranges and lemons, contain vitamin C."
+      },
+      {
+        "heading": "4. Using Opposite Ideas",
+        "content": "Sometimes a sentence gives an opposite idea to explain a word. Example: Unlike his noisy brother, Ravi is very quiet."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Exhausted",
+        "meaning": "Very tired. Context clue: The long journey made everyone feel exhausted.",
+        "sentence": "After walking for five hours, we were exhausted."
+      },
+      {
+        "word": "Ancient",
+        "meaning": "Very old. Context clue: The ancient building was built hundreds of years ago.",
+        "sentence": "We visited an ancient temple during our trip."
+      },
+      {
+        "word": "Generous",
+        "meaning": "Willing to give or share with others. Context clue: She shared all her food with her friends.",
+        "sentence": "The generous girl helped the children."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "What does 'exhausted' mean in this sentence? 'After the long race, the runners were exhausted.'",
+        "options": ["Very tired", "Very hungry", "Very excited"],
+        "correct_answer": "Very tired",
+        "explanation": "The long race makes the runners tired, so exhausted means very tired."
+      },
+      {
+        "question": "What does 'ancient' mean in this sentence? 'The ancient castle was built hundreds of years ago.'",
+        "options": ["New", "Very old", "Very small"],
+        "correct_answer": "Very old",
+        "explanation": "The phrase 'built hundreds of years ago' tells us that ancient means very old."
+      },
+      {
+        "question": "Which clue helps you understand the word 'generous'? 'Mala shared her lunch with everyone.'",
+        "options": [
+          "She was hungry.",
+          "She was willing to share.",
+          "She was running."
+        ],
+        "correct_answer": "She was willing to share.",
+        "explanation": "Sharing with others is an example of being generous."
+      }
+    ]
+  },
+  {
+    "resource_id": "R001",
+    "lesson_title": "Identifying Main Ideas in a Passage",
+    "introduction": "The main idea tells us what a passage or paragraph is mostly about. Finding the main idea helps us understand what we read.",
+    "sections": [
+      {
+        "heading": "1. What Is a Main Idea?",
+        "content": "The main idea is the most important point or message in a paragraph. It tells the reader what the paragraph is mainly about."
+      },
+      {
+        "heading": "2. Look for Important Information",
+        "content": "Read the paragraph carefully and identify repeated words, important facts and the topic being discussed."
+      },
+      {
+        "heading": "3. Find Supporting Details",
+        "content": "Supporting details provide examples, reasons or facts that explain the main idea."
+      },
+      {
+        "heading": "4. Practise with a Short Passage",
+        "content": "Read the whole passage and ask yourself: What is the writer mainly telling me? Avoid choosing a small detail instead of the overall message."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Main Idea Example",
+        "meaning": "Passage: Trees are important to our environment. They provide shade, produce oxygen and give homes to birds and other animals. Main idea: Trees are important to the environment.",
+        "sentence": "Trees provide shade and homes for animals."
+      },
+      {
+        "word": "Supporting Detail",
+        "meaning": "A supporting detail gives extra information about the main idea.",
+        "sentence": "Trees provide homes for birds."
+      },
+      {
+        "word": "Reading Tip",
+        "meaning": "Read all the sentences before deciding what the paragraph is mainly about.",
+        "sentence": "The main idea covers the whole passage, not just one sentence."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Read: 'Dogs make wonderful pets. They can be friendly, loyal and playful. Many families enjoy having dogs at home.' What is the main idea?",
+        "options": [
+          "Dogs make wonderful pets.",
+          "Dogs can run quickly.",
+          "Some families live in houses."
+        ],
+        "correct_answer": "Dogs make wonderful pets.",
+        "explanation": "The whole passage describes why dogs make good pets."
+      },
+      {
+        "question": "Read: 'Exercise is good for our health. It makes our muscles stronger and helps us stay active.' Which sentence is a supporting detail?",
+        "options": [
+          "Exercise is good for our health.",
+          "It makes our muscles stronger.",
+          "Everyone likes playing games."
+        ],
+        "correct_answer": "It makes our muscles stronger.",
+        "explanation": "This detail supports the main idea that exercise is good for health."
+      },
+      {
+        "question": "What should you do to find the main idea of a paragraph?",
+        "options": [
+          "Read only the first word.",
+          "Look at one small detail.",
+          "Read the whole paragraph and identify its main message."
+        ],
+        "correct_answer": "Read the whole paragraph and identify its main message.",
+        "explanation": "Reading the entire paragraph helps you understand its overall message."
+      }
+    ]
+  },
+  {
+    "resource_id": "R002",
+    "lesson_title": "Finding Specific Information in a Text",
+    "introduction": "Finding specific information means searching a passage for particular facts, names, dates, places or details. Reading techniques such as scanning help us find information quickly.",
+    "sections": [
+      {
+        "heading": "1. What Is Scanning?",
+        "content": "Scanning is a reading technique used to find specific information without reading every word. You move your eyes quickly over the text to locate the detail you need."
+      },
+      {
+        "heading": "2. Look for Keywords",
+        "content": "Identify important words in the question before searching the passage. Names, numbers, dates and places can help you locate an answer."
+      },
+      {
+        "heading": "3. Check the Details",
+        "content": "Read the sentence around the information you find. This helps you confirm that the detail answers the question correctly."
+      },
+      {
+        "heading": "4. Practise Scanning",
+        "content": "Read a question first, identify its keywords, scan the passage and then check the relevant sentence before answering."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Reading Passage",
+        "meaning": "A school trip will take place on Friday, 15 August. Students will visit the National Museum in Colombo. The bus will leave school at 8.00 a.m.",
+        "sentence": "The trip will take place on Friday, 15 August."
+      },
+      {
+        "word": "Finding a Place",
+        "meaning": "Question: Where will the students go? Keyword: Where. Answer: National Museum in Colombo.",
+        "sentence": "Students will visit the National Museum in Colombo."
+      },
+      {
+        "word": "Finding a Time",
+        "meaning": "Question: When will the bus leave? Keyword: When. Answer: 8.00 a.m.",
+        "sentence": "The bus will leave school at 8.00 a.m."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Read: 'Amal was born on 12 March 2012 in Kandy.' When was Amal born?",
+        "options": ["12 March 2012", "12 April 2012", "12 March 2013"],
+        "correct_answer": "12 March 2012",
+        "explanation": "The passage directly gives Amal's date of birth."
+      },
+      {
+        "question": "Read: 'The school library opens at 8.30 a.m. and closes at 3.00 p.m.' When does the library close?",
+        "options": ["8.30 a.m.", "3.00 p.m.", "4.00 p.m."],
+        "correct_answer": "3.00 p.m.",
+        "explanation": "Scanning for the word 'closes' helps us locate the closing time."
+      },
+      {
+        "question": "Which technique helps you find a particular date or name quickly in a passage?",
+        "options": ["Scanning", "Guessing", "Copying"],
+        "correct_answer": "Scanning",
+        "explanation": "Scanning helps readers locate specific information quickly."
+      }
+    ]
+  },
+  {
+    "resource_id": "W002",
+    "lesson_title": "Capitalisation and Punctuation",
+    "introduction": "Capitalisation means using capital letters in the correct places. Punctuation marks help make sentences clear and easy to understand.",
+    "sections": [
+      {
+        "heading": "1. Capital Letters at the Beginning",
+        "content": "Always begin a sentence with a capital letter. Example: My brother is a student."
+      },
+      {
+        "heading": "2. Names and Special Words",
+        "content": "Use capital letters for people's names, cities, countries, days and months. Examples: Asma, Colombo, Sri Lanka, Monday and January."
+      },
+      {
+        "heading": "3. Full Stops and Question Marks",
+        "content": "Use a full stop (.) at the end of a statement. Use a question mark (?) at the end of a direct question."
+      },
+      {
+        "heading": "4. Commas and Exclamation Marks",
+        "content": "Use commas (,) to separate items in a list. Use an exclamation mark (!) to express strong feelings or excitement."
+      }
+    ],
+    "examples": [
+      {
+        "sentence": "My name is Nimal.",
+        "subject": "My name",
+        "verb": "is",
+        "object": "Nimal"
+      },
+      {
+        "sentence": "Where do you live?",
+        "subject": "You",
+        "verb": "live",
+        "object": "Where"
+      },
+      {
+        "sentence": "I bought apples, oranges and bananas.",
+        "subject": "I",
+        "verb": "bought",
+        "object": "apples, oranges and bananas"
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the correctly capitalised sentence.",
+        "options": ["my name is sara.", "My name is Sara.", "My Name is sara."],
+        "correct_answer": "My name is Sara.",
+        "explanation": "A sentence begins with a capital letter, and a person's name also begins with a capital letter."
+      },
+      {
+        "question": "Which punctuation mark should end this question: 'Where are you going'?",
+        "options": [".", "?", ","],
+        "correct_answer": "?",
+        "explanation": "A question mark is used at the end of a direct question."
+      },
+      {
+        "question": "Which sentence uses commas correctly?",
+        "options": [
+          "I like apples oranges and bananas.",
+          "I like, apples oranges and bananas.",
+          "I like apples, oranges and bananas."
+        ],
+        "correct_answer": "I like apples, oranges and bananas.",
+        "explanation": "Commas separate items in a list."
+      }
+    ]
+  },
+
+  {
+    "resource_id": "G005",
+    "lesson_title": "Understanding Personal Pronouns",
+    "introduction": "Pronouns are words used instead of nouns. They help us avoid repeating the same names or things in sentences.",
+    "sections": [
+      {
+        "heading": "1. What Are Pronouns?",
+        "content": "A pronoun is a word used instead of a noun. Example: Instead of saying 'Sara is a student. Sara is kind.', we can say 'Sara is a student. She is kind.'"
+      },
+      {
+        "heading": "2. Subject Pronouns",
+        "content": "Subject pronouns perform the action in a sentence. They include I, you, he, she, it, we and they. Examples: He plays cricket. They read books."
+      },
+      {
+        "heading": "3. Object Pronouns",
+        "content": "Object pronouns receive the action in a sentence. They include me, you, him, her, it, us and them. Example: The teacher helped me."
+      },
+      {
+        "heading": "4. Choosing the Correct Pronoun",
+        "content": "Choose a pronoun that agrees with the person or thing it replaces. Examples: Nimal is a boy. He is kind. The girls are students. They are clever."
+      }
+    ],
+    "examples": [
+      {
+        "word": "She",
+        "meaning": "A subject pronoun used for a female person.",
+        "sentence": "Amali is my sister. She is twelve years old."
+      },
+      {
+        "word": "They",
+        "meaning": "A subject pronoun used for more than one person or thing.",
+        "sentence": "The children are playing. They are happy."
+      },
+      {
+        "word": "Him",
+        "meaning": "An object pronoun used for a male person.",
+        "sentence": "I saw Ravi and spoke to him."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the correct pronoun: Nimal is my friend. _____ is helpful.",
+        "options": ["She", "He", "They"],
+        "correct_answer": "He",
+        "explanation": "Nimal is a male person, so we use the pronoun 'He'."
+      },
+      {
+        "question": "Choose the correct pronoun: The girls are singing. _____ are happy.",
+        "options": ["It", "She", "They"],
+        "correct_answer": "They",
+        "explanation": "They is used for more than one person."
+      },
+      {
+        "question": "Which word is an object pronoun?",
+        "options": ["We", "Him", "She"],
+        "correct_answer": "Him",
+        "explanation": "Him is an object pronoun. It can receive the action in a sentence."
+      }
+    ]
+  },
+  {
+    "resource_id": "G006",
+    "lesson_title": "Using Prepositions of Place",
+    "introduction": "Prepositions of place are words that describe where a person, animal or object is located. Common examples include in, on, under, behind, between and next to.",
+    "sections": [
+      {
+        "heading": "1. Using In",
+        "content": "Use 'in' when something is inside a place or container. Example: The pencils are in the box."
+      },
+      {
+        "heading": "2. Using On",
+        "content": "Use 'on' when something is touching the surface of another object. Example: The book is on the table."
+      },
+      {
+        "heading": "3. Using Under and Behind",
+        "content": "Use 'under' when something is below another object. Use 'behind' when something is at the back of another object. Examples: The cat is under the chair. The boy is behind the door."
+      },
+      {
+        "heading": "4. Using Between and Next To",
+        "content": "Use 'between' when something is in the middle of two things. Use 'next to' when something is beside another thing. Examples: The school is between two shops. The bag is next to the desk."
+      }
+    ],
+    "examples": [
+      {
+        "word": "In",
+        "meaning": "Inside something.",
+        "sentence": "The apples are in the basket."
+      },
+      {
+        "word": "Under",
+        "meaning": "Below something.",
+        "sentence": "The shoes are under the bed."
+      },
+      {
+        "word": "Between",
+        "meaning": "In the space separating two things.",
+        "sentence": "The library is between the bank and the school."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Complete the sentence: The book is _____ the table.",
+        "options": ["on", "under", "behind"],
+        "correct_answer": "on",
+        "explanation": "We use 'on' when an object is resting on a surface."
+      },
+      {
+        "question": "Complete the sentence: The cat is hiding _____ the chair.",
+        "options": ["between", "under", "next to"],
+        "correct_answer": "under",
+        "explanation": "Under means below something."
+      },
+      {
+        "question": "Which preposition describes something in the middle of two objects?",
+        "options": ["Behind", "Between", "In"],
+        "correct_answer": "Between",
+        "explanation": "Between describes a position in the middle of two things."
+      }
+    ]
+  },
+  {
+    "resource_id": "V005",
+    "lesson_title": "Learning Common Action Verbs",
+    "introduction": "Action verbs are words that describe what a person, animal or thing does. Learning action verbs helps us describe everyday activities.",
+    "sections": [
+      {
+        "heading": "1. What Are Action Verbs?",
+        "content": "Action verbs describe actions or activities. Examples include run, jump, read, write, sing and dance."
+      },
+      {
+        "heading": "2. Actions at Home",
+        "content": "Common actions at home include cook, clean, wash, eat and sleep. Example: My mother cooks dinner."
+      },
+      {
+        "heading": "3. Actions at School",
+        "content": "Common school actions include read, write, learn, listen and draw. Example: Students read their books."
+      },
+      {
+        "heading": "4. Using Action Verbs in Sentences",
+        "content": "An action verb tells us what the subject does. Example: The boy runs quickly. The word 'runs' describes the boy's action."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Read",
+        "meaning": "To look at and understand written words.",
+        "sentence": "I read a storybook every evening."
+      },
+      {
+        "word": "Jump",
+        "meaning": "To push yourself off the ground using your legs.",
+        "sentence": "The children jump during the game."
+      },
+      {
+        "word": "Cook",
+        "meaning": "To prepare food.",
+        "sentence": "My father cooks breakfast."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Which word is an action verb?",
+        "options": ["Beautiful", "Run", "Happy"],
+        "correct_answer": "Run",
+        "explanation": "Run describes an action performed by a person or animal."
+      },
+      {
+        "question": "Choose the action verb: The girl sings a song.",
+        "options": ["Girl", "Sings", "Song"],
+        "correct_answer": "Sings",
+        "explanation": "Sings is the action performed by the girl."
+      },
+      {
+        "question": "Which action is commonly performed in a classroom?",
+        "options": ["Write", "Sleep", "Swim"],
+        "correct_answer": "Write",
+        "explanation": "Students commonly write in their books during classroom activities."
+      }
+    ]
+  },
+  {
+    "resource_id": "V006",
+    "lesson_title": "Understanding Word Meanings in Context",
+    "introduction": "Words can have different meanings depending on how they are used in a sentence. Understanding the surrounding sentence helps us identify the correct meaning.",
+    "sections": [
+      {
+        "heading": "1. Understanding Context",
+        "content": "Context means the words and information around a particular word. These clues help us understand its meaning."
+      },
+      {
+        "heading": "2. Words With Different Meanings",
+        "content": "Some words have more than one meaning. For example, 'light' can mean brightness or something that is not heavy. The sentence helps us understand which meaning is intended."
+      },
+      {
+        "heading": "3. Use the Whole Sentence",
+        "content": "Read the complete sentence before choosing a meaning. Example: 'The box is light, so I can carry it easily.' Here, light means not heavy."
+      },
+      {
+        "heading": "4. Practise Using Context",
+        "content": "Look for clues such as descriptions, actions and examples. Use these clues to select the meaning that makes sense in the sentence."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Light",
+        "meaning": "Not heavy.",
+        "sentence": "This bag is light, so I can carry it easily."
+      },
+      {
+        "word": "Bright",
+        "meaning": "Giving or reflecting a lot of light.",
+        "sentence": "The bright sun made the garden warm."
+      },
+      {
+        "word": "Whisper",
+        "meaning": "To speak very quietly.",
+        "sentence": "The students whisper in the library."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "What does 'light' mean in this sentence? 'The small bag is light, so the child can carry it.'",
+        "options": ["Not heavy", "Very dark", "Very expensive"],
+        "correct_answer": "Not heavy",
+        "explanation": "The sentence says the child can carry the bag easily, so light means not heavy."
+      },
+      {
+        "question": "What does 'whisper' mean in this sentence? 'Please whisper because the baby is sleeping.'",
+        "options": ["Speak loudly", "Speak quietly", "Sing a song"],
+        "correct_answer": "Speak quietly",
+        "explanation": "Whisper means to speak in a very quiet voice."
+      },
+      {
+        "question": "What does 'bright' mean in this sentence? 'The bright lamp helped me read at night.'",
+        "options": ["Giving plenty of light", "Very small", "Very noisy"],
+        "correct_answer": "Giving plenty of light",
+        "explanation": "The lamp helps the person read, so bright means giving plenty of light."
+      }
+    ]
+  },
+  {
+    "resource_id": "R003",
+    "lesson_title": "Understanding Short Stories",
+    "introduction": "A short story is a brief piece of writing about people, animals or events. Reading stories helps us understand characters, events and important messages.",
+    "sections": [
+      {
+        "heading": "1. Identify the Characters",
+        "content": "Characters are the people or animals in a story. Ask yourself who the story is about."
+      },
+      {
+        "heading": "2. Understand the Setting",
+        "content": "The setting tells us where and when a story happens. It may describe a school, a village, a forest or another place."
+      },
+      {
+        "heading": "3. Follow the Events",
+        "content": "Events are the things that happen in a story. Follow them in order to understand what happens first, next and last."
+      },
+      {
+        "heading": "4. Find the Message",
+        "content": "Some stories teach us a lesson or share an important message. Think about what the characters learn from their experiences."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Character",
+        "meaning": "A person or animal in a story.",
+        "sentence": "Amal is the main character in the story."
+      },
+      {
+        "word": "Setting",
+        "meaning": "The place and time where a story happens.",
+        "sentence": "The story takes place in a small village."
+      },
+      {
+        "word": "Message",
+        "meaning": "An important lesson or idea in a story.",
+        "sentence": "The story teaches us to be kind to others."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Read: 'Mala found a lost puppy near her school. She took it home, gave it food and helped find its owner.' Who is the main character?",
+        "options": ["Mala", "The teacher", "The puppy's owner"],
+        "correct_answer": "Mala",
+        "explanation": "Mala is the person the story mainly describes."
+      },
+      {
+        "question": "Read: 'Ravi visited his grandmother in a village during the school holidays.' Where did Ravi visit?",
+        "options": ["A hospital", "A village", "A library"],
+        "correct_answer": "A village",
+        "explanation": "The passage says Ravi visited his grandmother in a village."
+      },
+      {
+        "question": "A story shows a child helping an elderly person. What lesson might the story teach?",
+        "options": [
+          "Be kind and helpful",
+          "Never talk to anyone",
+          "Avoid helping others"
+        ],
+        "correct_answer": "Be kind and helpful",
+        "explanation": "Helping an elderly person demonstrates kindness and helpfulness."
+      }
+    ]
+  },
+  {
+    "resource_id": "R004",
+    "lesson_title": "Reading Comprehension Practice",
+    "introduction": "Reading comprehension means reading a passage and understanding its information. It involves identifying main ideas, finding details and making simple conclusions.",
+    "sections": [
+      {
+        "heading": "1. Read Carefully",
+        "content": "Read the passage carefully to understand what it is about. Do not rush through the sentences."
+      },
+      {
+        "heading": "2. Identify Important Details",
+        "content": "Look for important information such as names, places, dates, activities and reasons."
+      },
+      {
+        "heading": "3. Understand the Meaning",
+        "content": "Think about what the sentences mean. Use surrounding information to understand unfamiliar words."
+      },
+      {
+        "heading": "4. Answer Using the Passage",
+        "content": "Read each question carefully and find the relevant information in the passage. Choose an answer that is supported by the text."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Reading Passage",
+        "meaning": "Rani enjoys gardening. Every morning, she waters the plants in her garden. She grows roses, jasmine and sunflowers.",
+        "sentence": "Rani waters her plants every morning."
+      },
+      {
+        "word": "Finding a Detail",
+        "meaning": "Question: What flowers does Rani grow? Answer: Roses, jasmine and sunflowers.",
+        "sentence": "She grows roses, jasmine and sunflowers."
+      },
+      {
+        "word": "Making a Conclusion",
+        "meaning": "Rani takes care of her plants regularly, so we can conclude that she enjoys gardening.",
+        "sentence": "Rani enjoys gardening."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Read: 'Rani enjoys gardening. Every morning, she waters the plants in her garden. She grows roses, jasmine and sunflowers.' What does Rani do every morning?",
+        "options": [
+          "Waters her plants",
+          "Visits her school",
+          "Reads a newspaper"
+        ],
+        "correct_answer": "Waters her plants",
+        "explanation": "The passage directly says that Rani waters her plants every morning."
+      },
+      {
+        "question": "Which flowers does Rani grow?",
+        "options": [
+          "Tulips and lilies",
+          "Roses, jasmine and sunflowers",
+          "Only roses"
+        ],
+        "correct_answer": "Roses, jasmine and sunflowers",
+        "explanation": "The passage lists roses, jasmine and sunflowers."
+      },
+      {
+        "question": "What can we conclude about Rani?",
+        "options": [
+          "She dislikes plants",
+          "She enjoys gardening",
+          "She never waters plants"
+        ],
+        "correct_answer": "She enjoys gardening",
+        "explanation": "Rani regularly cares for her garden, showing that she enjoys gardening."
+      }
+    ]
+  },
+  {
+    "resource_id": "W003",
+    "lesson_title": "Building Simple English Paragraphs",
+    "introduction": "A paragraph is a group of sentences about one main idea. A good paragraph has a clear topic sentence, supporting details and a concluding sentence.",
+    "sections": [
+      {
+        "heading": "1. Topic Sentence",
+        "content": "The topic sentence introduces the main idea of the paragraph. Example: My school is a wonderful place."
+      },
+      {
+        "heading": "2. Supporting Sentences",
+        "content": "Supporting sentences provide details or examples about the main idea. Example: It has a large playground. My teachers are helpful."
+      },
+      {
+        "heading": "3. Concluding Sentence",
+        "content": "The concluding sentence brings the paragraph to a natural ending. Example: I enjoy learning at my school."
+      },
+      {
+        "heading": "4. Arrange Sentences in Order",
+        "content": "Start with the topic sentence, add supporting details and finish with a concluding sentence. Keep all sentences related to the same topic."
+      }
+    ],
+    "examples": [
+      {
+        "word": "Topic Sentence",
+        "meaning": "Introduces the main idea.",
+        "sentence": "My favourite animal is the elephant."
+      },
+      {
+        "word": "Supporting Detail",
+        "meaning": "Provides extra information about the main idea.",
+        "sentence": "Elephants are large animals with long trunks."
+      },
+      {
+        "word": "Concluding Sentence",
+        "meaning": "Finishes the paragraph.",
+        "sentence": "I think elephants are wonderful animals."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Which sentence is the best topic sentence for a paragraph about your school?",
+        "options": [
+          "My school is a wonderful place.",
+          "I ate an apple yesterday.",
+          "The rain started at night."
+        ],
+        "correct_answer": "My school is a wonderful place.",
+        "explanation": "The sentence introduces the topic of the paragraph."
+      },
+      {
+        "question": "Which sentence supports the topic 'I enjoy reading books'?",
+        "options": [
+          "My shoes are black.",
+          "Books help me learn new things.",
+          "The bus is late."
+        ],
+        "correct_answer": "Books help me learn new things.",
+        "explanation": "This sentence provides a supporting detail about reading books."
+      },
+      {
+        "question": "Which part of a paragraph brings the writing to an ending?",
+        "options": ["Topic sentence", "Title", "Concluding sentence"],
+        "correct_answer": "Concluding sentence",
+        "explanation": "The concluding sentence finishes the paragraph and reinforces its main idea."
+      }
+    ]
+  },
+  {
+    "resource_id": "W004",
+    "lesson_title": "Writing About Daily Routines",
+    "introduction": "A daily routine is a description of activities we do regularly. We can write about our routines using the present simple tense and time expressions.",
+    "sections": [
+      {
+        "heading": "1. Use the Present Simple",
+        "content": "Use the present simple to describe regular activities. Examples: I wake up early. I go to school. I do my homework."
+      },
+      {
+        "heading": "2. Use Time Expressions",
+        "content": "Time expressions help explain when activities happen. Examples: in the morning, in the afternoon, in the evening and at night."
+      },
+      {
+        "heading": "3. Arrange Activities in Order",
+        "content": "Describe activities in the order they usually happen. You can use first, then, after that and finally."
+      },
+      {
+        "heading": "4. Write a Short Paragraph",
+        "content": "Combine your sentences into a paragraph. Example: I wake up at six o'clock. Then I brush my teeth and have breakfast. I go to school in the morning. Finally, I do my homework in the evening."
+      }
+    ],
+    "examples": [
+      {
+        "word": "First",
+        "meaning": "Used to introduce the first activity.",
+        "sentence": "First, I wake up at six o'clock."
+      },
+      {
+        "word": "Then",
+        "meaning": "Used to describe the next activity.",
+        "sentence": "Then, I brush my teeth."
+      },
+      {
+        "word": "Finally",
+        "meaning": "Used to introduce the last activity.",
+        "sentence": "Finally, I go to bed at night."
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "Choose the correct sentence about a daily routine.",
+        "options": [
+          "I goes to school every day.",
+          "I go to school every day.",
+          "I going to school every day."
+        ],
+        "correct_answer": "I go to school every day.",
+        "explanation": "We use the base form 'go' with the subject 'I' in the present simple."
+      },
+      {
+        "question": "Which expression is commonly used to describe the time after lunch?",
+        "options": ["In the afternoon", "At midnight", "Yesterday morning"],
+        "correct_answer": "In the afternoon",
+        "explanation": "In the afternoon describes the time after the morning and around the middle part of the day."
+      },
+      {
+        "question": "Which word is useful for introducing the final activity in a routine?",
+        "options": ["First", "Finally", "Next"],
+        "correct_answer": "Finally",
+        "explanation": "Finally is used to introduce the last activity in a sequence."
+      }
+    ]
+  }
+]
